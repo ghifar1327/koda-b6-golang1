@@ -1,0 +1,1 @@
+## Add a function to calculate the area and circumference of a circle using Golang. Use the float64 data type for decimal numbers, and math.Pi to retrieve the value of pi provided by Golang.
